@@ -1,38 +1,51 @@
-# Expense Sharing App
+<h1 align="center">Hi, I'm Malick Umair Rehan 👋</h1>
+<h3 align="center">Full-Stack Web Developer · PHP / MySQL · Python</h3>
 
-The Expense Sharing App is a simple Python-based application that helps friends or roommates track shared expenses and manage balances.
+---
 
-## Table of Contents
-- [Features](#features)
-- [Usage](#usage)
-- [Installation](#installation)
-- [Contributing](#contributing)
-- [License](#license)
+## 👨‍💻 About Me
 
-## Features
+I'm a full-stack web developer focused on building practical, business-ready web applications. I mainly work with **PHP (custom MVC)**, **MySQL / MariaDB**, and **Python**, and I enjoy turning real-world problems — attendance tracking, payroll, inventory, and business workflows — into clean, maintainable software.
 
-- Add expenses, specifying the payer, amount, and participants.
-- Split bills among roommates and automatically update balances.
-- View individual balances and the expense history.
+I'm the developer behind **Seakumb Digital**, and I build and ship complete applications from database design through to deployment, including:
 
-## Usage
+- QR-based attendance & kiosk systems
+- Payroll, leave & salary management
+- POS / inventory / ERP systems
+- CMS and business websites
 
-1. **Clone the repository:**
+---
 
-   ```bash
-   git clone   https://github.com/malickumairrehan/malickumairrehan/blob/0f246451085cbb55e838f7722849689725449f20/Expense%20Manager%20for%20Roommates
-   cd expense-sharing-app
-Run the application:
-    python expense_manager.py
-Follow the on-screen instructions:
+## 🚀 Latest Project
 
-Enter the names of roommates separated by commas.
-Choose from the available options to add expenses, view balances, or exit the app.
-Installation
-No additional dependencies are required to run the Expense Sharing App. Ensure you have Python installed on your machine.
+### [GraphTick — QR Attendance & Payroll Management System](https://github.com/malickumairrehan/graphtic-qr-attendance)
 
-Contributing
-Contributions are welcome! If you find any issues or have suggestions for improvements, feel free to open an issue or submit a pull request.
+<p align="center">
+  <img src="https://raw.githubusercontent.com/malickumairrehan/graphtic-qr-attendance/master/public/assets/graphtick-logo.png" alt="GraphTick Logo" height="120" />
+</p>
 
-License
-This project is licensed under the MIT License.
+A complete **QR attendance + payroll + leave management** system built with **PHP 8.2+ and MySQL**.
+
+- QR time-in / time-out with a public kiosk
+- Payroll engine with allowances, deductions, overtime, partial payments & payslips
+- Employee self-service leave requests & automatic balance deduction
+- Role-based access control
+- CSV / Excel / PDF reports
+
+👉 **[View repository](https://github.com/malickumairrehan/graphtic-qr-attendance)**
+
+---
+
+## 🛠️ Tech Stack
+
+- **Backend:** PHP, Python
+- **Databases:** MySQL / MariaDB
+- **Frontend:** HTML, CSS, JavaScript, Bootstrap, AdminLTE
+- **Tools:** Git, GitHub, Composer
+
+---
+
+## 📫 Connect
+
+- **GitHub:** [malickumairrehan](https://github.com/malickumairrehan)
+- **Email:** umairmalicksh@gmail.com
